@@ -1,0 +1,512 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("../image/gym.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #f9fafb;
+}
+
+header {
+    background: rgba(0,0,0,0.35);
+    padding: 25px 0;
+}
+
+header h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 15px;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.7);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 9px 18px;
+    background: rgba(249,115,22,0.85); /* orange */
+    color: white;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: #ea580c; /* darker orange */
+    transform: translateY(-2px);
+}
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 10px;
+    background: transparent;
+    box-shadow: none;
+}
+
+h2, h3 {
+    text-align: center;
+    margin: 25px 0 15px;
+    color: #ffffff;
+    text-shadow: 0 4px 18px rgba(0,0,0,0.8);
+}
+.button-group {
+    display: flex;         
+    gap: 5px;              
+    align-items: center;   
+}
+
+.button-group form,
+.button-group a {
+    display: inline-flex;  
+    align-items: center;   
+    justify-content: center; 
+}
+
+.btn-edit, .btn-delete {
+    padding: 5px 12px;    
+    font-size: 14px;
+    border-radius: 5px;
+    border: none;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    height: auto;           
+    min-width: 60px;        
+    line-height: normal;     
+}
+
+form {
+    max-width: 480px;
+    margin: 25px auto;
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    padding: 30px;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255,255,255,0.18);
+    color: #ffffff;
+    font-size: 14px;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    color: #e5e7eb;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #f97316; /* orange */
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+form button:hover {
+    background: #ea580c; /* darker orange */
+}
+
+table {
+    width: 100%;
+    margin-top: 25px;
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(14px);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+}
+
+table thead {
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    color: white;
+}
+
+table th,
+table td {
+    padding: 14px;
+    text-align: center;
+}
+
+table tr:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+a {
+    color: #f97316; 
+}
+
+a:hover {
+    color: #ea580c;
+}
+
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    padding: 20px;
+    color: #e5e7eb;
+    font-size: 14px;
+    background: rgba(0,0,0,0.35);
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.dashboard-card {
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    padding: 35px 20px;
+    border-radius: 22px;
+    text-align: center;
+    text-decoration: none;
+    color: #ffffff;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+    transition: all 0.3s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255,255,255,0.18);
+}
+
+.dashboard-card span {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.section {
+    margin-top: 40px;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+}
+
+.login-card {
+    background: #fff;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.login-card h2 {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.login-card input:focus {
+    outline: none;
+    border-color: #f97316; /* orange focus */
+}
+
+.btn-login {
+    width: 100%;
+    padding: 10px;
+    background: #f97316; /* orange login button */
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-login:hover {
+    background: #ea580c; /* darker orange hover */
+}
+
+.error-box {
+    background: #ffe6e6;
+    color: #c0392b;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body.landing-dark {
+    background: #0d0d0d;
+    color: #fff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #0d0d0d;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .logo {
+    font-weight: bold;
+    font-size: 24px;
+    color: #f97316;
+}
+
+.navbar nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #f97316;
+}
+
+.navbar .btn-join {
+    background: #f97316;
+    padding: 8px 20px;
+    border-radius: 25px;
+    color: #fff;
+}
+
+.navbar .btn-join:hover {
+    background: #ea580c;
+}
+
+/* HERO SECTION */
+.hero-dark {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 8%;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("../image/gym.jpg") center/cover no-repeat;
+    min-height: 80vh;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #f97316;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+    line-height: 1.5;
+    color: #d1d5db;
+}
+
+.btn-primary {
+    padding: 12px 28px;
+    background: #f97316;
+    color: #fff;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background: #ea580c;
+}
+
+.hero-image img {
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+body.landing-dark {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url("../image/gym.jpg") center/cover no-repeat fixed;
+    color: #f9fafb;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background: transparent; /* Important so BG shows through */
+}
+
+/* LANDING PAGE BUTTONS */
+.landing-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.landing-buttons a {
+    padding: 14px 28px;
+    background: #f97316; /* same as btn-primary */
+    color: #fff;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    text-align: center;
+    display: inline-block;
+    min-width: 160px;
+}
+
+.landing-buttons a:hover {
+    background: #ea580c; /* darker orange on hover */
+    transform: translateY(-3px);
+}
+
+
+/* PROGRAMS */
+.programs {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.programs h2 {
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.program-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.program-card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.program-card:hover {
+    background: rgba(255,255,255,0.1);
+    transform: translateY(-5px);
+}
+
+.program-card h3 {
+    margin-bottom: 15px;
+    color: #f97316;
+}
+
+.program-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #f97316;
+    text-decoration: none;
+}
+
+.program-card a:hover {
+    text-decoration: underline;
+}
+
+/* WHY JOIN US */
+.why-join {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.why-join-image img {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+
+.footer-logo {
+    font-weight: bold;
+    font-size: 24px;
+    color: #f97316;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 20px;
+}
+
+.footer-links h4 {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    display: block;
+    color: #888;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+.footer-links a:hover {
+    color: #f97316;
+}
